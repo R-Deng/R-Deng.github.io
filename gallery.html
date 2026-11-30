@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery — Ruixuan Deng</title>
+  <meta name="description" content="Grid collages and interactive photo pieces by Ruixuan Deng, visual artist and photographer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400&family=Noto+Sans+SC:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="canonical" href="https://r-deng.github.io/gallery.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ruixuan Deng">
+  <meta property="og:title" content="Gallery — Ruixuan Deng">
+  <meta property="og:description" content="Grid collages and interactive photo pieces by Ruixuan Deng, visual artist and photographer.">
+  <meta property="og:url" content="https://r-deng.github.io/gallery.html">
+  <meta property="og:image" content="https://r-deng.github.io/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gallery — Ruixuan Deng">
+  <meta name="twitter:description" content="Grid collages and interactive photo pieces by Ruixuan Deng, visual artist and photographer.">
+  <meta name="twitter:image" content="https://r-deng.github.io/assets/og.jpg">
+</head>
+<body class="page-gallery">
+  <div class="gridlines" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="index.html">ruixuan.</a>
+    <nav>
+      <a href="index.html"><span class="idx">←</span>home</a>
+      <a href="#live-works"><span class="idx">01</span>live</a>
+      <a href="#prints"><span class="idx">02</span>prints</a>
+    </nav>
+    <span class="stamp mono">visual work</span>
+  </header>
+
+  <main id="top">
+    <section class="gallery-intro">
+      <p class="mono label">Visual Artist &nbsp;/&nbsp; Photographer</p>
+      <h1>Gallery<span class="dot">.</span></h1>
+      <p class="prose-lead">Photographs cut into grids and reassembled as Swiss-grid collages, stretched pixels, and halftone specimen sheets, with color withheld except where the eye looks. The live pieces run in your browser; touch them.</p>
+    </section>
+
+    <section id="live-works" class="block">
+      <header class="block-head">
+        <span class="mono num">L</span>
+        <h2>Live <span class="cn-sub">可交互作品</span></h2>
+        <span class="rule"></span>
+      </header>
+      <div id="live" class="live"></div>
+    </section>
+
+    <section id="prints" class="block">
+      <header class="block-head">
+        <span class="mono num">P</span>
+        <h2>Prints <span class="cn-sub">拼贴</span></h2>
+        <span class="rule"></span>
+      </header>
+      <div id="works" class="works" aria-label="Collage prints"></div>
+    </section>
+  </main>
+
+  <footer class="foot mono">
+    <span>© 2026 Ruixuan Deng</span>
+    <span class="barcode" aria-hidden="true"></span>
+    <a href="index.html">← back to home</a>
+  </footer>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <div class="lb-inner frame">
+      <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+      <div class="lb-head mono"><span id="lb-fig"></span><button type="button" id="lb-close" class="btn mono">close ✕</button></div>
+      <div class="lb-body">
+        <img id="lb-img" alt="">
+        <aside class="lb-side mono">
+          <h3 id="lb-title"></h3>
+          <p id="lb-note" class="lb-note"></p>
+          <p class="note-title">— palette</p>
+          <ol id="lb-palette" class="palette"></ol>
+          <p class="lb-nav"><button type="button" id="lb-prev" class="btn mono">← prev</button><button type="button" id="lb-next" class="btn mono">next →</button></p>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/photos/photos.js"></script>
+  <script src="assets/works/works.js"></script>
+  <script src="assets/live.js"></script>
+  <script src="assets/gallery.js"></script>
+  <script src="assets/analytics.js" defer></script>
+</body>
+</html>
